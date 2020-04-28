@@ -4,24 +4,34 @@
 ### Navbar
 ### Socials
 
+***
+
 
 ## Main
 ### Hero Title 
 
+
+***
 
 ## About
 ### Hero Info
 ### Hero Description
 
 
+***
+
 ## Skills
 ### Skills Description
 ### Skills List
+
+***
 
 ## Works
 ### Work Preview
 ### Work Description
 ### Tags
+
+***
 
 
 ## Yells
@@ -34,11 +44,15 @@
 ### Input
 
 
+***
+
 ## Footer
 ### Copyright
 ### Nav
 ### Socials
 ### Quote
+
+***
 
 
 # Shared Components
