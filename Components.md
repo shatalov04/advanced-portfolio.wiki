@@ -8,14 +8,13 @@
 
 
 ## Main
-### Developer Title 
-
+### Developer
 
 ***
 
 ## About
-### Developer Info
-### Developer Description
+### About Info
+### About Description
 
 
 ***
