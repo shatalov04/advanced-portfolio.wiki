@@ -8,14 +8,14 @@
 
 
 ## Main
-### Hero Title 
+### Developer Title 
 
 
 ***
 
 ## About
-### Hero Info
-### Hero Description
+### Developer Info
+### Developer Description
 
 
 ***
