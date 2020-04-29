@@ -1,7 +1,7 @@
 # Components
 ## Header
 ### Initials
-### Navbar
+### Nav
 ### Socials
 
 ***
@@ -58,7 +58,7 @@
 
 ## Section
 ### Section Title
-### Navbar
+### Nav
 ### Socials
 ### Tags
 ### Input
